@@ -161,12 +161,12 @@ body.go .hc h1 .ch{transform:none;opacity:1}
 
 <style>
 #man{padding:clamp(110px,14vw,200px) 0}
-#man .mg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(40px,6vw,100px);align-items:center}
+#man .mg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,100px);align-items:center}
 #man #mt{font:300 clamp(30px,3.8vw,56px)/1.2 "Cormorant Garamond",serif;margin:0;max-width:20ch;letter-spacing:-.01em}
 #man .art{position:relative;aspect-ratio:1194/1317;border-radius:4px;overflow:hidden;box-shadow:0 40px 100px -30px rgba(0,0,0,.8)}
-#man .art img{width:100%;height:110%;object-fit:cover;display:block}
+#man .art img{width:100%;height:100%;object-fit:contain;display:block}
 #man .art::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(210,176,106,.25);pointer-events:none}
-@media(max-width:860px){#man .mg{grid-template-columns:1fr}#man .art{max-width:460px}}
+@media(max-width:860px){#man .mg{grid-template-columns:1fr}#man .art{max-width:560px;width:100%}}
 #man .wd{opacity:.16;transition:opacity .3s}#man .wd.on{opacity:1}#man .wd.gd{color:var(--gold2);font-style:italic}
 #man .sig{margin-top:36px;display:flex;align-items:center;gap:16px;color:var(--mute);font-size:14px}#man .sig b{font:italic 400 24px "Cormorant Garamond",serif;color:var(--gold)}
 </style>
@@ -175,7 +175,7 @@ body.go .hc h1 .ch{transform:none;opacity:1}
   <p id="mt">İnsan yalnızca geçmiş deneyimlerinden ibaret değildir. Kendi düşüncelerini, duygularını, bedensel tepkilerini ve davranışlarını tanıdıkça yeni seçimler geliştirebilir.</p>
   <div class="sig" data-r><b>Saniye Talaslı</b>Kurucu öğreti belgesi</div>
   </div>
-  <div class="art" data-clip><img src="kirmizi-portre.jpg" alt="Kırmızı fırça darbeleriyle boyanmış, başında altın yörüngeler parlayan, gözleri kapalı bir kadın portresi ve el yazısıyla “Bir gün bana ‘Nasıl başardın?’ diye sorarsanız, en çok ‘başaramadıklarımı’ anlatacağım…” sözleri" data-par="-6"></div>
+  <div class="art" data-clip><img src="kirmizi-portre.jpg" alt="Kırmızı fırça darbeleriyle boyanmış, başında altın yörüngeler parlayan, gözleri kapalı bir kadın portresi ve el yazısıyla “Bir gün bana ‘Nasıl başardın?’ diye sorarsanız, en çok ‘başaramadıklarımı’ anlatacağım…” sözleri"></div>
 </div></section>
 
 <style>
@@ -591,7 +591,7 @@ body.go .hc h1 .ch{transform:none;opacity:1}
 @media(max-width:860px){.au{grid-template-columns:1fr}.ac2{padding:20px;gap:16px}.pp{width:64px;height:64px}}
 </style>
 <section id="mantralarim" class="band"><div class="wrap">
-  <div class="sh"><div><p class="eye" data-r>Dinle, nefes al, bırak</p><h2 data-r>Mantra<i>larım</i></h2></div><p class="lead" data-r style="max-width:44ch;margin:0">Dans müziği, meditasyon müzikleri, rehberli meditasyonlar ve nefes pratikleri. Kulaklığını tak, gözlerini kapat ve kendini sese bırak.</p></div>
+  <div class="sh"><div><p class="eye" data-r>Dinle, nefes al, bırak</p><h2 data-r>Mantra<i>larım</i></h2></div><p class="lead" data-r style="max-width:44ch;margin:0">Mantra, dans müziği, rehberli meditasyonlar ve nefes pratikleri. Kulaklığını tak, gözlerini kapat ve kendini sese bırak.</p></div>
   <div class="au" id="au"></div>
 </div></section>
 
@@ -689,6 +689,41 @@ body.go .bgm{opacity:1}
 @media(max-width:820px){.mcta{display:block}.cg{grid-template-columns:1fr}.cg div+div{border-left:0;border-top:1px solid var(--line)}footer .wrap{padding-bottom:100px}}
 </style>
 <style>
+#akey{position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 50%,rgba(140,20,26,.45),transparent 55%),radial-gradient(ellipse at 85% 30%,rgba(210,176,106,.14),transparent 50%),#0a0706}
+#akey .ag{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,6vw,100px);align-items:center}
+#akey .fr{position:relative;max-width:480px;width:100%;margin:auto;aspect-ratio:720/1043;border-radius:6px;overflow:hidden;box-shadow:0 50px 110px -30px rgba(0,0,0,.9),0 0 80px -20px rgba(210,176,106,.35)}
+#akey .fr img{width:100%;height:100%;object-fit:cover;display:block}
+#akey h2{font-size:clamp(36px,4.4vw,62px)}
+#akey .two{display:flex;align-items:center;gap:clamp(14px,2vw,26px);margin:26px 0 8px;flex-wrap:wrap}
+#akey .two b{font:500 clamp(54px,7.4vw,112px)/1 "Cormorant Garamond",serif;letter-spacing:.06em}
+#akey .two .ac{color:#c8302a;text-shadow:0 0 40px rgba(200,48,42,.45)}
+#akey .two .ky{color:var(--gold2);text-shadow:0 0 40px rgba(243,223,174,.35)}
+#akey .two span{font:italic 300 clamp(24px,2.4vw,34px) "Cormorant Garamond",serif;color:var(--mute)}
+#akey .lead{color:var(--ink)}
+#akey .q{margin:34px 0 0;font:italic 400 clamp(24px,2.4vw,34px)/1.3 "Cormorant Garamond",serif;color:var(--gold2)}
+.ch2{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.ch2 button{min-height:52px;padding:0 24px;border-radius:99px;border:0;cursor:pointer;font:500 15px Manrope,sans-serif;transition:transform .4s var(--ease),box-shadow .4s,background .4s}
+.ch2 .x{background:rgba(200,48,42,.14);color:#ffd2c8;box-shadow:inset 0 0 0 1px rgba(200,48,42,.6)}.ch2 .x:hover,.ch2 .x[aria-pressed=true]{background:#8e1f1c;color:#fff}
+.ch2 .y{background:rgba(210,176,106,.12);color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold)}.ch2 .y:hover,.ch2 .y[aria-pressed=true]{background:linear-gradient(135deg,#f3dfae,#d2b06a 50%,#a57c3a);color:#170e07}
+#akr{min-height:0;margin-top:22px;padding:0;border-radius:12px;overflow:hidden;max-height:0;opacity:0;transition:max-height .8s var(--ease),opacity .6s,padding .6s}
+#akr.on{max-height:420px;opacity:1;padding:22px 24px;background:rgba(241,233,220,.04);box-shadow:inset 0 0 0 1px var(--line)}
+#akr p{margin:0 0 16px;color:var(--ink)}
+@media(max-width:860px){#akey .ag{grid-template-columns:1fr}#akey .fr{max-width:380px}.ch2 button{flex:1 1 100%}#akr .b{width:100%;justify-content:space-between}}
+</style>
+<section id="akey" class="band"><div class="wrap ag">
+  <div class="fr" data-clip><img src="aci-keyif.jpg" alt="Başında kırmızı güllerden ve altın ışınlardan taç, kırmızı kadife elbiseli, altın dolunayın önünde kahkahayla gülen kıvırcık saçlı kadın tablosu" loading="lazy"></div>
+  <div>
+    <p class="eye" data-r>Neşe frekansı</p>
+    <h2 data-r>Beyin sadece iki şekilde beslenir</h2>
+    <div class="two" data-r><b class="ac">ACI</b><span>ve</span><b class="ky">KEYİF</b></div>
+    <p class="lead" data-r>Kodlarınızı neşe frekansına geçirdiğinizde tüm dünyanız ve sorunlarınız çözülmüş demektir.</p>
+    <p class="q" data-r>Şimdi bak hayatına: Acıların içinde misin, neşenin içinde misin?</p>
+    <div class="ch2" data-r role="group" aria-label="Kendine sor"><button class="x" data-v="aci" aria-pressed="false">Acıların içindeyim</button><button class="y" data-v="nese" aria-pressed="false">Neşenin içindeyim</button></div>
+    <div id="akr" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
 #zk{position:relative;overflow:hidden;background:linear-gradient(120deg,#2a0d10,#120908 60%);border-block:1px solid var(--line)}
 #zk .in{display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:40px;align-items:center;padding-block:clamp(70px,9vw,120px)}
 #zk h2 i{color:var(--gold2)}#zk p.lead{margin-top:18px}
@@ -726,7 +761,7 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const AR='<span class="ar"><svg><use href="#arr"/></svg></span>';
 
 /* menu */
-const MN=[["kurucu","Kurucu"],["hakkimda.html","Hakkımda: Hikâyem"],["barok","Geçmişin Sarayı"],["fark","En Büyük Farkım"],["yolculuk","Zihni Nasıl Tasarlıyoruz"],["kitaplarim.html","Kitaplarım ve İmza Günleri"],["enstrumanlar.html","Enstrüman Eğitimleri"],["yorumlar.html","Müşteri Yorumları"],["metod","SİMYA Metodu"],["nefes","Nefes ve Meditasyon"],["dans","Somatik Boşaltım Dansı"],["psiko","Psiko Dans ve Flow Dans"],["egitimler","Eğitimler"],["seanslar","Seanslar"],["rezervasyon.html","Seans Rezervasyonu"],["hayat","Hayat Yolu Haritalarınız"],["harita","Bilinç Haritalarınız"],["mantra","Meditasyon ve Mantralar"],["mantralarim","Mantralarım"],["vip","VIP Dönüşüm Paketleri"],["numeroloji","Numerolojik Analizler"],["astroloji","Astrolojik Analizler"],["iletisim","İletişim"],["zihin-kodlama.html","Zihin Kodlama formu"]];
+const MN=[["kurucu","Kurucu"],["hakkimda.html","Hakkımda: Hikâyem"],["barok","Geçmişin Sarayı"],["fark","En Büyük Farkım"],["yolculuk","Zihni Nasıl Tasarlıyoruz"],["kitaplarim.html","Kitaplarım ve İmza Günleri"],["enstrumanlar.html","Enstrüman Eğitimleri"],["yorumlar.html","Müşteri Yorumları"],["metod","SİMYA Metodu"],["nefes","Nefes ve Meditasyon"],["dans","Somatik Boşaltım Dansı"],["psiko","Psiko Dans ve Flow Dans"],["egitimler","Eğitimler"],["seanslar","Seanslar"],["rezervasyon.html","Seans Rezervasyonu"],["hayat","Hayat Yolu Haritalarınız"],["harita","Bilinç Haritalarınız"],["mantra","Meditasyon ve Mantralar"],["mantralarim","Mantralarım"],["vip","VIP Dönüşüm Paketleri"],["numeroloji","Numerolojik Analizler"],["astroloji","Astrolojik Analizler"],["iletisim","İletişim"],["akey","Acı ve Keyif"],["zihin-kodlama.html","Zihin Kodlama formu"]];
 $('#mnl').innerHTML=MN.map((m,i)=>`<li><a href="${m[0].endsWith('.html')?m[0]:'#'+m[0]}" style="transition-delay:${.15+i*.04}s"><small>${String(i+1).padStart(2,'0')}</small>${m[1]}</a></li>`).join('');
 const mb=$('#mb');
 const setM=o=>{document.body.classList.toggle('mo',o);mb.setAttribute('aria-expanded',o);if(window.__l)o?__l.stop():__l.start()};
@@ -788,7 +823,7 @@ function showM(i){mi=i;q.classList.add('x');setTimeout(()=>{q.textContent=MA[i][
 $$('#mqd button').forEach((b,i)=>b.addEventListener('click',()=>showM(i)));q.textContent=MA[0][0];qt.textContent=MA[0][1];showM(0);
 
 /* vip */
-const T=[["Nigredo","Kurşun","Farkındalığın başladığı ilk adım; kendi haritanızı görmek isteyenler için.",["4 birebir dönüşüm seansı","Kişisel bilinç haritası","Rehberli meditasyon kayıtları","Haftalık uygulama planı"]],["Albedo","Gümüş","Arınma ve merkezlenme; beden ve zihin bütünlüğü için derinleşen süreç.",["8 birebir dönüşüm seansı","Bilinç haritası ve kök örüntü çalışması","Nefes ve handpan seansları","Numerolojik analiz","Seanslar arası mesaj desteği"]],["Rubedo","Altın","Yeni kimliğin doğduğu tam dönüşüm; 12 haftalık özel eşlik.",["12 hafta birebir program","SİMYA metodunun tüm aşamaları","Numerolojik ve astrolojik analiz","Kişiye özel mantra ve meditasyon","Program sonu takip görüşmesi"]]];
+const T=[["Nigredo","Kurşun","Farkındalığın başladığı ilk adım; kendi haritanızı görmek isteyenler için.",["4 birebir dönüşüm seansı","Kişisel bilinç haritası","Rehberli meditasyon kayıtları","Haftalık uygulama planı"]],["Albedo","Gümüş","Arınma ve merkezlenme; beden ve zihin bütünlüğü için derinleşen süreç.",["8 birebir dönüşüm seansı","Bilinç haritası ve kök örüntü çalışması","Nefes ve handpan seansları","Numerolojik analiz","Seanslar arası mesaj desteği"]],["Rubedo","Altın","Yeni kimliğin doğduğu tam dönüşüm; 4 haftalık özel eşlik.",["4 hafta birebir program","SİMYA metodunun tüm aşamaları","Numerolojik ve astrolojik analiz","Kişiye özel mantra ve meditasyon","Program sonu takip görüşmesi"]]];
 $('#tr3').innerHTML=T.map((t,i)=>`<article class="ti${i==2?' f':''}">${i==2?'<span class="bdg">Tam dönüşüm</span>':''}<div class="ix"><span class="s">${t[1]}</span><h3>${t[0]}</h3><p class="d">${t[2]}</p><ul>${t[3].map(x=>`<li>${x}</li>`).join('')}</ul><a class="b ${i==2?'p':'g'}" href="#iletisim">Bilgi al${AR}</a></div></article>`).join('');
 
 /* wheels */
@@ -825,7 +860,7 @@ const CL=[["Psiko Dans","Duyguların ve iç dünyanın hareketle ifade bulduğu,
 $('#cls').innerHTML=CL.map(c=>`<article class="cl" data-r><h3><small>Dans sınıfı</small>${c[0]}</h3><p>${c[1]}</p><a class="wa" href="${waLink(c[0])}" ${WA?'target="_blank" rel="noopener"':''}><span>${waIc}</span>WhatsApp ile kayıt ol</a></article>`).join('');
 
 /* mantralarım audio */
-const AU=[["Dans müziği","Bu müzikle kendini dansa bırak","Tıkla","media/dans-muzigi.mp3"],["Müzik","Meditasyon müzikleri","Dinle","media/meditasyon-muzigi.mp3"],["Rehberli","Meditasyonlar","Dinle, tıkla","media/meditasyon.mp3"],["Nefes","Bu nefes pratiklerine başla","Dinle","media/nefes-pratigi.mp3"]];
+const AU=[["Mantra","Mantra","Dinle","media/mantra.mp3"],["Dans müziği","Bu müzikle kendini dansa bırak","Tıkla","media/dans-muzigi.mp3"],["Rehberli","Meditasyonlar","Dinle, tıkla","media/meditasyon.mp3"],["Nefes","Bu nefes pratiklerine başla","Dinle","media/nefes-pratigi.mp3"]];
 const PLAY='<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7Z" fill="currentColor"/></svg>',PAUSE='<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>';
 const fmt=t=>isFinite(t)?Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'):'0:00';
 $('#au').innerHTML=AU.map((a,i)=>`<article class="ac2" data-r><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div><button class="pp" data-i="${i}" aria-label="${a[1]} — oynat">${PLAY}</button><div><small>${a[0]}</small><h3>${a[1]}</h3><span class="cta">${a[2]}</span><div class="sk"><span class="cur">0:00</span><input type="range" min="0" max="100" step="0.1" value="0" aria-label="${a[1]} ilerleme"><span class="dur">–</span></div></div><audio preload="none" src="${a[3]}"></audio></article>`).join('');
@@ -864,6 +899,11 @@ if(!window.__BSO_IN_SHELL){const A=$('#bgmA'),W=$('#bgm'),B=$('#bgmBtn'),IC=$('#
  ui();
  if(!off)setTimeout(()=>play().then(rm).catch(()=>{ST.textContent='Dokununca başlar';['pointerdown','keydown','touchstart'].forEach(t=>addEventListener(t,first,true))}),RM?200:2000);
 }
+
+/* acı ve keyif */
+{const R={aci:['Bunu fark etmek, değişimin ilk adımıdır. Kodlarını acıdan neşe frekansına birlikte geçirelim.','zihin-kodlama.html','Zihin Kodlama formunu doldur'],nese:['Ne güzel! Bu frekansı korumak ve büyütmek için mantralarla, nefesle ve dansla beslemeye devam et.','#mantralarim','Mantralarımı dinle']};
+ const box=$('#akr'),bs=$$('.ch2 button');
+ bs.forEach(b=>b.addEventListener('click',()=>{const r=R[b.dataset.v];bs.forEach(x=>x.setAttribute('aria-pressed',x===b));box.innerHTML=`<p>${r[0]}</p><a class="b p" href="${r[1]}">${r[2]}<span class="ar"><svg><use href="#arr"/></svg></span></a>`;box.classList.add('on')}))}
 
 /* nav + mobile cta */
 const nav=$('#nav'),mc=$('#mcta');let ly=0;

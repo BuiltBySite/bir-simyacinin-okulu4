@@ -13,10 +13,10 @@ Tek sayfalık, statik tanıtım web sitesi. Derleme gerektirmez: `index.html` do
 - `logo.webp` — okul mührü
 - `kirmizi-portre.jpg` — kurucu öğretisi görseli
 - `somatik-dans.jpg` — Somatik Boşaltım Dansı bölümü görseli
-- `barok.jpg`, `psiko-dans.jpg`, `hayat-haritasi.jpg` — bölüm görselleri
+- `barok.jpg`, `psiko-dans.jpg`, `hayat-haritasi.jpg`, `aci-keyif.jpg` — bölüm görselleri
 - `kitaplar/` — kitap kapakları
 - `imza/` — yazar imza günleri fotoğrafları
-- `media/` — nefes egzersizi videosu, Mantralarım ses kayıtları ve fon müziği (`arka-plan-muzigi.mp3`)
+- `media/` — nefes egzersizi videosu, Mantralarım ses kayıtları (mantra, dans müziği, meditasyon, nefes) ve fon müziği (`arka-plan-muzigi.mp3`)
 - `zihin-kodlama.html` — Zihin Kodlama başvuru formu
 - `hakkimda.html` — Hakkımda: “Yıldızların altında büyüyen kız” hikâyesi (`taht.jpg` kapanış görseli)
 - `kitaplarim.html` — Kitaplarım ve yazar imza günleri sayfası
