@@ -17,6 +17,8 @@
     };
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',put);else put();
   }
+  /* Yönetim panelinde düzenlenirken: fon müziği ve WhatsApp butonu kapalı */
+  if(/[?&]duzenle=1\b/.test(location.search)&&window.parent!==window){window.__BSO_IN_SHELL=true;window.__BSO_DUZENLEME=true;try{document.write('<style>.bgm,#waf{display:none!important}</style>')}catch(e){}return}
   if(window.name===FRAME){window.__BSO_IN_SHELL=true;document.documentElement.classList.add('in-shell');try{document.write('<style>.bgm{display:none!important}</style>')}catch(e){}return}
   /* Kabuk yalnızca site doğrudan açıldığında kurulur; başka bir sayfanın içinde (ör. önizleme ekranı) gösterilirken
      ya da daha önce çerçeve açılamadıysa sayfa kendi başına çalışır. */

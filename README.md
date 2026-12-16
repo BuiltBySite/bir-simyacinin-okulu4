@@ -38,3 +38,16 @@ Kurucu · Geçmişin Sarayı · En Büyük Farkım · Zihni Nasıl Tasarlıyoruz
 ## Yapılacaklar
 - `form-config.js` içine web3forms erişim anahtarını yaz.
 - İletişim bölümüne telefon, e-posta ve Instagram bilgilerini ekle.
+
+## Yönetim paneli (Admin Panel)
+
+Ana sayfadaki menüde (sağ üstteki üç çizgi) **Admin Panel** düğmesi `admin.html` sayfasını açar. Varsayılan şifre `admin123`'tür; ilk girişten sonra **Hesap** sekmesinden değiştirin.
+
+- Yazılar doğrudan sayfanın üzerinde düzenlenir; görsel, video, ses ve bağlantılar tıklanınca soldaki panelden değiştirilir.
+- Kartlar, maddeler, kitaplar, yorumlar gibi tekrar eden içerikler **Listeler** sekmesindedir.
+- **Sayfa** sekmesinde Google başlığı/açıklaması ile "Son kaydı geri al" ve "Sayfayı orijinaline döndür" bulunur.
+- **Değişiklikleri Kaydet** ile değişiklikler Netlify Blobs'a yazılır; `netlify/edge-functions/icerik` her sayfa isteğinde bunları HTML'e işler, böylece tüm ziyaretçiler güncel hali görür (Google da dahil).
+
+Çalışması için site Netlify'a **GitHub deposundan** bağlı olmalıdır (fonksiyonlar ve edge fonksiyonu derlenir). Sürükle-bırak ile yüklenen sitelerde panel çalışmaz.
+
+Dosyalar: `admin.html` (giriş + panel), `duzenle.js` (sayfa üstü düzenleyici, yalnızca panelde yüklenir), `netlify/functions/yonetim` (API: giriş, kaydet, geri al, yükleme, şifre), `netlify/functions/medya.mjs` (yüklenen dosyalar), `netlify/edge-functions/icerik` (değişiklikleri sayfalara uygulama). Düzenlenebilir ögeler HTML'de `data-e` kimlikleriyle işaretlidir; bu kimlikleri değiştirmeyin.

@@ -36,3 +36,12 @@
   }
   var s=document.createElement('script');s.type='application/ld+json';s.text=JSON.stringify({"@context":"https://schema.org","@graph":graph});head.appendChild(s);
 })();
+
+/* Yönetim paneli: sayfa admin.html içinde ?duzenle=1 ile açıldığında düzenleyiciyi yükle */
+(function(){
+  try{
+    if(!/[?&]duzenle=1\b/.test(location.search)||window.parent===window||!window.parent.BSO_ADMIN)return;
+    var s=document.createElement('script');s.src='duzenle.js?v=1';s.defer=true;
+    (document.readyState==='loading')?document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(s)}):document.body.appendChild(s);
+  }catch(e){}
+})();
