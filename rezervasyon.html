@@ -1,18 +1,20 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-page="booking">
 <head>
 <meta charset="utf-8">
 <script src="site-shell.js"></script>
+<script src="seo.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Saniye Talaslı">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seans Rezervasyonu · Bir Simyacının Okulu</title>
+<title>Seans Rezervasyonu · Bir Simyacının Okulu · Eskişehir</title>
 <meta name="claude:search" content="Bir Simyacının Okulu seans rezervasyon sayfası. Ziyaretçi seans türünü ve biçimini seçer, tercih ettiği tarih ve saati işaretler, iletişim bilgilerini ve doğum tarihini yazarak rezervasyon talebi gönderir. Koyu bordo ve altın tonlarında, adım adım ilerleyen bir randevu formudur.">
-<meta name="description" content="Bir Simyacının Okulu seans rezervasyonu — seansını seç, tarihini belirle, ekibimiz seninle iletişime geçsin.">
-<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#0a0706">
+<meta name="description" content="Bireysel dönüşüm, nefes ve ses, Zihin Kodlama, somatik dans, numeroloji, astroloji ve enstrüman eğitimleri için Eskişehir’de ya da online seans rezervasyonu yapın.">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#0a0706">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Bir Simyacının Okulu"><meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="Seans Rezervasyonu — Bir Simyacının Okulu"><meta property="og:description" content="Seansını seç, tarihini belirle; ekibimiz seninle iletişime geçsin.">
+<meta property="og:title" content="Seans Rezervasyonu · Bir Simyacının Okulu · Eskişehir"><meta property="og:description" content="Bireysel dönüşüm, nefes ve ses, Zihin Kodlama, somatik dans, numeroloji, astroloji ve enstrüman eğitimleri için Eskişehir’de ya da online seans rezervasyonu yapın.">
 <meta property="og:image" content="og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="og-image.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="ortak.css">
 <style>
 /* VOICE: sakin, davetkâr, güven veren; kişisel bir başvuru.
    IDEA: simyacının defteri — her adım bir sayfa çevirir.
@@ -58,6 +60,7 @@ h1{font-size:clamp(46px,5.6vw,78px);font-weight:300}h1 i{color:var(--gold2)}
   <h1>Seans <i>Rezervasyonu</i></h1>
   <p class="intro">Dönüşüm bir seansla başlar.</p>
   <p class="sub">Seansını ve sana uygun zamanı seç. Ekibimiz uygunluğu teyit ederek seninle iletişime geçsin ve rezervasyonunu kesinleştirsin.</p>
+  <p class="kvn kvn-first">Kişisel verileriniz, rezervasyon talebinizin değerlendirilmesi, seans organizasyonunun yapılması ve sizinle iletişime geçilmesi amacıyla işlenmektedir. Kişisel verilerinizin işlenmesine ilişkin detaylı bilgiye <a href="kvkk.html">KVKK Aydınlatma Metni</a> üzerinden ulaşabilirsiniz.</p>
 <style>
 .prog{display:flex;align-items:center;gap:14px;margin-bottom:30px}
 .bar{flex:1;height:2px;background:rgba(241,233,220,.12);border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;width:25%;background:linear-gradient(90deg,#a57c3a,#f3dfae);transition:width .8s var(--ease)}
@@ -146,11 +149,11 @@ legend,.lb{display:block;padding:0;font:400 clamp(25px,2.4vw,32px)/1.2 "Cormoran
       <div class="fld"><label for="ds">Doğum saatin</label><small>Biliyorsan; astrolojik analiz için gerekir.</small><input id="ds" type="time"></div>
       <div class="fld"><label for="dy">Doğum yerin</label><small>Şehir ve ülke</small><input id="dy" autocomplete="off" placeholder="İstanbul, Türkiye"></div>
     </div>
-    <div class="fld"><label for="not">Eklemek istediğin bir not</label><textarea id="not" placeholder="Seanstan beklentin, bilmemizi istediğin bir durum…"></textarea></div>
+    <div class="fld"><label for="not">Eklemek istediğin bir not</label><textarea id="not" placeholder="Seanstan beklentin, bilmemizi istediğin bir durum…" aria-describedby="not-s"></textarea><span class="sens" id="not-s">Lütfen bu alanda sağlık bilgilerinizi, hastalık geçmişinizi veya başvurunuz için gerekli olmayan diğer hassas kişisel verilerinizi paylaşmayınız.</span></div>
     <div class="sum" id="sum"></div>
-    <label class="kv"><input type="checkbox" id="kvkk"><span>Paylaştığım bilgilerin, rezervasyonum hakkında benimle iletişime geçilmesi ve seansımın hazırlanması amacıyla işlenmesini kabul ediyorum. <span class="req">*</span></span></label>
-    <div class="er" id="kvkk-e">Devam etmek için onay kutusunu işaretle.</div>
   </section>
+
+  <p class="kvn">Kişisel verileriniz, rezervasyon talebinizin değerlendirilmesi, seans organizasyonunun yapılması ve sizinle iletişime geçilmesi amacıyla işlenmektedir. Kişisel verilerinizin işlenmesine ilişkin detaylı bilgiye <a href="kvkk.html">KVKK Aydınlatma Metni</a> üzerinden ulaşabilirsiniz.</p>
 
   <div class="nav"><button type="button" class="b g" id="bk" hidden>← Geri</button><span></span><button type="submit" class="b p" id="nx"><span id="nxt">Devam et</span><span class="ar"><svg><use href="#arr"/></svg></span></button></div>
   <div class="msg" id="msg" role="alert"></div>
@@ -164,6 +167,8 @@ legend,.lb{display:block;padding:0;font:400 clamp(25px,2.4vw,32px)/1.2 "Cormoran
   <p><a href="index.html">Ana sayfaya dön →</a></p>
 </div>
 </main>
+<footer class="sf"><div class="wrap"><a class="brand" href="index.html"><img src="logo.webp" alt=""><span><b>BİR SİMYACININ OKULU</b><small>Kurucu Saniye Talaslı</small></span></a><span>Bu çalışmalar tıbbi ya da psikolojik tedavinin yerine geçmez.</span><span class="ct">Eskişehir · <a href="https://wa.me/905303683949" target="_blank" rel="noopener">0 530 368 39 49</a> · <a href="https://www.instagram.com/s.talasli/" target="_blank" rel="noopener">@s.talasli</a></span><div class="flegal"><div class="fln" role="navigation" aria-label="Yasal bilgilendirme"><b>Yasal Bilgilendirme</b><a href="kvkk.html">KVKK Aydınlatma Metni</a><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></div><span>© <span class="yr">2026</span> Bir Simyacının Okulu. Tüm hakları saklıdır.</span></div></div></footer>
+<script>for(const e of document.querySelectorAll('.yr'))e.textContent=new Date().getFullYear()</script>
 </div>
 </div>
 
@@ -190,14 +195,13 @@ const val=n=>(f.querySelector(`input[name="${n}"]:checked`)||{}).value||'';
 const err=(id,on)=>{$('#'+id+'-e').classList.toggle('on',on);const el=$('#'+id);if(el&&el.tagName==='INPUT')el.setAttribute('aria-invalid',on)};
 ['o1','o3'].forEach(id=>$('#'+id).addEventListener('change',()=>err(id,false)));
 ['gun','ad','tel','mail','dt'].forEach(id=>$('#'+id).addEventListener('input',()=>err(id,false)));
-$('#kvkk').addEventListener('change',()=>err('kvkk',false));
 function valid(i){
  if(i===0){const ok=!!val('seans');err('o1',!ok);return ok}
  if(i===1){const g=$('#gun').value,ok=!!g&&g>=$('#gun').min,h=!!val('saat');err('gun',!ok);err('o3',!h);if(!ok)$('#gun').focus();return ok&&h}
  const ad=$('#ad').value.trim(),tel=$('#tel').value.replace(/\D/g,''),m=$('#mail').value.trim(),dt=$('#dt').value;
- const a=ad.length>=3&&/\s/.test(ad),t=tel.length>=10&&tel.length<=15,e=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m),d=!!dt&&dt<=$('#dt').max,k=$('#kvkk').checked;
- err('ad',!a);err('tel',!t);err('mail',!e);err('dt',!d);err('kvkk',!k);
- const fi=[!a&&'#ad',!t&&'#tel',!e&&'#mail',!d&&'#dt'].find(Boolean);if(fi)$(fi).focus();return a&&t&&e&&d&&k}
+ const a=ad.length>=3&&/\s/.test(ad),t=tel.length>=10&&tel.length<=15,e=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m),d=!!dt&&dt<=$('#dt').max;
+ err('ad',!a);err('tel',!t);err('mail',!e);err('dt',!d);
+ const fi=[!a&&'#ad',!t&&'#tel',!e&&'#mail',!d&&'#dt'].find(Boolean);if(fi)$(fi).focus();return a&&t&&e&&d}
 const summary=()=>`<b>${esc(val('seans'))}</b> · ${esc(val('bicim'))}<br>${esc(trd($('#gun').value))} · saat ${esc(val('saat'))}`;
 function show(i){s=i;steps.forEach((x,j)=>x.classList.toggle('on',j===i));$('#pb').style.width=((i+1)/steps.length*100)+'%';$('#pt').textContent=`Adım ${i+1} / ${steps.length}`;bk.hidden=i===0;nxt.textContent=i===steps.length-1?'Talebi gönder':'Devam et';msg.classList.remove('on');
  if(i===2)$('#sum').innerHTML='Seçimin: '+summary();
@@ -210,7 +214,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();if(!valid(s))return;if(
   'Seans':val('seans'),'Biçim':val('bicim'),'Tercih edilen tarih':trd($('#gun').value),'Tercih edilen saat':val('saat'),'Alternatif tarih':trd($('#alt').value)||'Belirtilmedi',
   'Ad Soyad':ad,'Telefon':$('#tel').value.trim(),'E-posta':$('#mail').value.trim(),
   'Doğum tarihi':trd($('#dt').value),'Doğum saati':$('#ds').value||'Belirtilmedi','Doğum yeri':$('#dy').value.trim()||'Belirtilmedi',
-  'Not':$('#not').value.trim()||'—','İletişim onayı':'Onaylandı'};
+  'Not':$('#not').value.trim()||'—'};
  if(!CFG.key){msg.innerHTML='Form henüz e-postaya bağlanmadığı için gönderilemedi. Bize WhatsApp’tan yazabilirsin: <a href="https://wa.me/905303683949" target="_blank" rel="noopener" style="color:#f3dfae">0 530 368 39 49</a>';msg.classList.add('on');return}
  nx.disabled=true;nxt.textContent='Gönderiliyor…';
  try{const r=await fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CFG.key,...data})});const j=await r.json().catch(()=>({}));

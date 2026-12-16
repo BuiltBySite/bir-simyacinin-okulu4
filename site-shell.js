@@ -22,7 +22,8 @@
      ya da daha önce çerçeve açılamadıysa sayfa kendi başına çalışır. */
   var embedded=true;try{embedded=window.top!==window}catch(e){}
   var noShell=false;try{noShell=sessionStorage.getItem('bso-noshell')==='1'}catch(e){}
-  if(embedded||noShell){addWA();return}
+  var bot=/bot|crawl|spider|slurp|bingpreview|lighthouse|pagespeed|facebookexternalhit|whatsapp|telegram|twitterbot|linkedinbot|embedly|headless/i.test(navigator.userAgent||'');
+  if(embedded||noShell||bot){addWA();return}
   var WA=(window.BSO_WA||'905303683949');
   try{window.stop()}catch(e){}
   var url=location.href;
@@ -30,7 +31,7 @@
   document.documentElement.innerHTML=
   '<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+(document.title||'Bir Simyacının Okulu')+'</title>'+
   '<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#0a0706">'+
-  '<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">'+
+  '<link rel="stylesheet" href="fonts.css">'+
   '<style>'+
   'html,body{margin:0;height:100%;background:#0a0706;overflow:hidden;color-scheme:dark}'+
   '#bsoF{position:fixed;inset:0;width:100%;height:100%;border:0;display:block;background:#0a0706}'+

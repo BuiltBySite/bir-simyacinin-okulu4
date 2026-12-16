@@ -24,6 +24,11 @@ Tek sayfalık, statik tanıtım web sitesi. Derleme gerektirmez: `index.html` do
 - `enstruman/` — enstrüman eğitimleri fotoğrafları
 - `yorumlar.html` — müşteri yorumları sayfası. Yeni yorum eklemek için görseli `yorumlar/` klasörüne koyup sayfadaki `const Y=[...]` listesine bir satır ekleyin: `["dosya.jpg","Konu","kısa alıntı"]`
 - `rezervasyon.html` — seans rezervasyon talebi formu (doğum tarihi/saati/yeri alanlarıyla)
+- `kvkk.html`, `gizlilik-politikasi.html` — KVKK Aydınlatma Metni ve Gizlilik Politikası (taslak; işletme bilgileri tamamlanıp hukuki onay alınacak). `_redirects` ile `/kvkk` ve `/gizlilik-politikasi` adresleri de çalışır.
+- `fonts.css`, `fonts/`, `vendor/` — yazı tipleri ve kütüphaneler sitede barındırılır (Google Fonts / CDN bağlantısı yok)
+- `ortak.css` — ortak footer (yasal bağlantılar, telif) ve form aydınlatma notları
+- `seo.js` — canonical adres, paylaşım görselinin tam adresi ve yapılandırılmış veri (JSON-LD)
+- `robots.txt` — arama motorlarına izin; alan adı belli olunca sitemap eklenecek
 - `site-shell.js` — kalıcı kabuk: sayfalar bir çerçevede açılır, fon müziği ve sağ alttaki WhatsApp butonu kabukta kalır; böylece sayfa geçişlerinde müzik susmaz
 - `form-config.js` — ortak ayarlar: `key` alanına web3forms.com erişim anahtarı (formlar e-postaya gelir), `BSO_WA` alanına WhatsApp numarası (dans ve enstrüman kayıt butonları)
 

@@ -1,18 +1,20 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-page="mindcode">
 <head>
 <meta charset="utf-8">
 <script src="site-shell.js"></script>
+<script src="seo.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Saniye Talaslı">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zihin Kodlama · Bir Simyacının Okulu</title>
+<title>Zihin Kodlama Başvurusu · Bir Simyacının Okulu · Eskişehir</title>
 <meta name="claude:search" content="Bir Simyacının Okulu'nun Zihin Kodlama başvuru formu. Ziyaretçi adını, telefonunu ve e-postasını yazar, değişim istediği alanları seçer, durumu ne kadar süredir yaşadığını ve harekete geçmeye hazır olup olmadığını işaretler. Koyu bordo ve altın tonlarında, adım adım ilerleyen lüks bir başvuru formudur.">
-<meta name="description" content="Zihin Kodlama — Değişim, neyi değiştirmek istediğini fark etmekle başlar. 3 kısa soruyu yanıtla, ekibimiz seninle iletişime geçsin.">
-<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#0a0706">
+<meta name="description" content="Zihin Kodlama sürecine başvurun: 3 kısa soruyu yanıtlayın, Bir Simyacının Okulu ekibi sizinle iletişime geçerek süreci anlatsın.">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#0a0706">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Bir Simyacının Okulu"><meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="Zihin Kodlama — Bir Simyacının Okulu"><meta property="og:description" content="Değişim, neyi değiştirmek istediğini fark etmekle başlar. 3 kısa soruyu yanıtla.">
+<meta property="og:title" content="Zihin Kodlama Başvurusu · Bir Simyacının Okulu · Eskişehir"><meta property="og:description" content="Zihin Kodlama sürecine başvurun: 3 kısa soruyu yanıtlayın, Bir Simyacının Okulu ekibi sizinle iletişime geçerek süreci anlatsın.">
 <meta property="og:image" content="og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="og-image.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="ortak.css">
 <style>
 /* VOICE: sakin, davetkâr, güven veren; kişisel bir başvuru.
    IDEA: simyacının defteri — her adım bir sayfa çevirir.
@@ -59,6 +61,7 @@ h1{font-size:clamp(46px,5.6vw,78px);font-weight:300}h1 i{color:var(--gold2)}
   <h1>Zihin <i>Kodlama</i></h1>
   <p class="intro">Değişim, neyi değiştirmek istediğini fark etmekle başlar.</p>
   <p class="sub">3 kısa soruyu yanıtla, ekibimiz seninle iletişime geçerek Zihin Kodlama sürecini ve nasıl ilerleyebileceğini anlatsın.</p>
+  <p class="kvn kvn-first">Kişisel verileriniz, başvurunuzun değerlendirilmesi ve sizinle iletişime geçilmesi amacıyla işlenmektedir. Kişisel verilerinizin işlenmesine ilişkin detaylı bilgiye <a href="kvkk.html">KVKK Aydınlatma Metni</a> üzerinden ulaşabilirsiniz.<span class="sens">Lütfen sağlık durumunuz, tıbbi geçmişiniz, psikolojik rahatsızlıklarınız, kullandığınız ilaçlar veya başvurunuz için gerekli olmayan diğer hassas kişisel bilgilerinizi paylaşmayınız.</span></p>
 
 <style>
 .prog{display:flex;align-items:center;gap:14px;margin-bottom:30px}
@@ -128,9 +131,9 @@ legend,.lb{display:block;padding:0;font:400 clamp(25px,2.4vw,32px)/1.2 "Cormoran
 
   <section class="stp" data-s="3">
     <fieldset><legend>Bu durumu değiştirmek ve hayatında farklı sonuçlar oluşturmak için harekete geçmeye hazır mısın?</legend><p class="hint">Yalnızca birini seç.</p><div class="opts" id="o3"></div></fieldset>
-    <label class="kv"><input type="checkbox" id="kvkk" name="kvkk_onay" value="Onaylandı"><span>Paylaştığım bilgilerin, Zihin Kodlama süreci hakkında benimle iletişime geçilmesi amacıyla işlenmesini kabul ediyorum. <span class="req">*</span></span></label>
-    <div class="er" id="kvkk-e">Devam etmek için onay kutusunu işaretle.</div>
   </section>
+
+  <p class="kvn">Kişisel verileriniz, başvurunuzun değerlendirilmesi ve sizinle iletişime geçilmesi amacıyla işlenmektedir. Kişisel verilerinizin işlenmesine ilişkin detaylı bilgiye <a href="kvkk.html">KVKK Aydınlatma Metni</a> üzerinden ulaşabilirsiniz.</p>
 
   <div class="nav"><button type="button" class="b g" id="bk" hidden>← Geri</button><span></span><button type="submit" class="b p" id="nx"><span id="nxt">Devam et</span><span class="ar"><svg><use href="#arr"/></svg></span></button></div>
   <div class="msg" id="msg" role="alert"></div>
@@ -143,6 +146,8 @@ legend,.lb{display:block;padding:0;font:400 clamp(25px,2.4vw,32px)/1.2 "Cormoran
   <p><a href="index.html">Bir Simyacının Okulu'nu keşfetmeye devam et →</a></p>
 </div>
 </main>
+<footer class="sf"><div class="wrap"><a class="brand" href="index.html"><img src="logo.webp" alt=""><span><b>BİR SİMYACININ OKULU</b><small>Kurucu Saniye Talaslı</small></span></a><span>Bu çalışmalar tıbbi ya da psikolojik tedavinin yerine geçmez.</span><span class="ct">Eskişehir · <a href="https://wa.me/905303683949" target="_blank" rel="noopener">0 530 368 39 49</a> · <a href="https://www.instagram.com/s.talasli/" target="_blank" rel="noopener">@s.talasli</a></span><div class="flegal"><div class="fln" role="navigation" aria-label="Yasal bilgilendirme"><b>Yasal Bilgilendirme</b><a href="kvkk.html">KVKK Aydınlatma Metni</a><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></div><span>© <span class="yr">2026</span> Bir Simyacının Okulu. Tüm hakları saklıdır.</span></div></div></footer>
+<script>for(const e of document.querySelectorAll('.yr'))e.textContent=new Date().getFullYear()</script>
 </div>
 </div>
 
@@ -151,7 +156,7 @@ legend,.lb{display:block;padding:0;font:400 clamp(25px,2.4vw,32px)/1.2 "Cormoran
 {
 const CFG=window.BSO_FORM||{endpoint:'https://api.web3forms.com/submit',key:''};
 
-const A=[["Kaygı ve korkular","Gelecek kaygısı, ölüm, hastalık, sevdiklerini veya para kaybetme korkusu vb."],["İlişkiler","Aile, eş, partner, sosyal ilişkiler ve iletişim problemleri"],["Mutsuzluk","Hayattan keyif alamamak, tatminsizlik, sürekli bir eksiklik hissetmek"],["Bağımlılıklar","Sigara, alkol, sosyal medya, oyun, yeme vb."],["Özgüven ve kendime verdiğim değer","Yetersizlik, değersizlik, kendine güvenememe"],["Kendimi tanımak ve keşfetmek","Kendini tanıyamamak, ne istediğini bilememek, hayatını anlamlandıramamak"],["Para ve gelir","Gelir seviyesini artıramamak, parayı yönetememek, finansal özgürlüğü sağlayamamak"],["Erteleme, odaklanma ve motivasyon","Başlayamamak, devam ettirememek, istikrarsızlık"],["Hedeflerime ulaşamamak","İstediği sonuçları alamamak, başarısızlık"],["Sürekli aynı problemleri yaşamak","Aynı kısır döngülerde kalmak, ne yaparsa yapsın aynı sonuçlarla karşılaşmak"]];
+const A=[["Kaygı ve korkular","Gelecek kaygısı, ölüm, hastalık, sevdiklerini veya para kaybetme korkusu vb."],["İlişkiler","Aile, eş, partner, sosyal ilişkiler ve iletişim problemleri"],["Mutsuzluk","Hayattan keyif alamamak, tatminsizlik, sürekli bir eksiklik hissetmek"],["Özgüven ve kendime verdiğim değer","Yetersizlik, değersizlik, kendine güvenememe"],["Kendimi tanımak ve keşfetmek","Kendini tanıyamamak, ne istediğini bilememek, hayatını anlamlandıramamak"],["Para ve gelir","Gelir seviyesini artıramamak, parayı yönetememek, finansal özgürlüğü sağlayamamak"],["Erteleme, odaklanma ve motivasyon","Başlayamamak, devam ettirememek, istikrarsızlık"],["Hedeflerime ulaşamamak","İstediği sonuçları alamamak, başarısızlık"],["Sürekli aynı problemleri yaşamak","Aynı kısır döngülerde kalmak, ne yaparsa yapsın aynı sonuçlarla karşılaşmak"]];
 const B=["1 yıldan daha az","1–3 yıldır","3–5 yıldır","5 yıldan uzun süredir","Kendimi bildim bileli"];
 const C=["Evet, artık değişim için harekete geçmek istiyorum.","Evet, ancak nereden başlayacağımı bilmiyorum.","Önce bunu nasıl değiştirebileceğimi öğrenmek istiyorum."];
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -170,10 +175,8 @@ function valid(i){
   const a=ad.length>=3&&/\s/.test(ad),t=tel.length>=10&&tel.length<=15,e=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m);
   err('ad',!a);err('tel',!t);err('mail',!e);const fi=[!a&&'#ad',!t&&'#tel',!e&&'#mail'].find(Boolean);if(fi)$(fi).focus();return a&&t&&e}
  if(i===1){const ok=checked('alan').length>0;err('o1',!ok);return ok}
- if(i===3){const ok=$('#kvkk').checked;err('kvkk',!ok);return ok}
  return true}
 ['ad','tel','mail'].forEach(id=>$('#'+id).addEventListener('input',()=>err(id,false)));
-$('#kvkk').addEventListener('change',()=>err('kvkk',false));
 function show(i){s=i;steps.forEach((x,j)=>x.classList.toggle('on',j===i));$('#pb').style.width=((i+1)/steps.length*100)+'%';$('#pt').textContent=`Adım ${i+1} / ${steps.length}`;bk.hidden=i===0;nxt.textContent=i===steps.length-1?'Gönder':'Devam et';msg.classList.remove('on');
  const top=f.getBoundingClientRect().top+scrollY-90;if(scrollY>top)scrollTo({top,behavior:'smooth'});
  const fo=steps[i].querySelector('input');if(fo&&i>0)fo.focus({preventScroll:true})}
@@ -186,7 +189,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();if(!valid(s))return;if(
   'Değişim istenen alanlar':checked('alan').join(', '),
   'Ne kadar zamandır':checked('sure')[0]||'Belirtilmedi',
   'Harekete geçmeye hazır mı':checked('hazirlik')[0]||'Belirtilmedi',
-  'İletişim onayı':'Onaylandı'};
+  };
  if(!CFG.key){msg.innerHTML='Form henüz e-postaya bağlanmadığı için gönderilemedi. Bize WhatsApp’tan yazabilirsin: <a href="https://wa.me/905303683949" target="_blank" rel="noopener" style="color:#f3dfae">0 530 368 39 49</a>';msg.classList.add('on');return}
  nx.disabled=true;nxt.textContent='Gönderiliyor…';
  try{const r=await fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CFG.key,...data})});const j=await r.json().catch(()=>({}));
